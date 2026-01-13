@@ -1,0 +1,25 @@
+{
+    "name": "maarsson/issue-tracker",
+    "description": "Pluggable issue tracker service for Laravel applications.",
+    "keywords": [
+        "issue-tracker",
+        "bug-tracker",
+        "laravel"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Maarsson\\IssueTracker\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "VMaarsson",
+            "email": "viktor@maarsson.se"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
